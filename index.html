@@ -1,0 +1,1152 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Álvaro Porcel · Reformas en Córdoba sin sorpresas · 658 636 457</title>
+  <meta name="description" content="Reformas integrales en Córdoba desde hace más de 20 años. Precio cerrado desde el primer día, plazos reales y alguien que coge el teléfono. Pide presupuesto gratis.">
+  <meta name="keywords" content="reformas integrales Córdoba, empresa reformas Córdoba, reforma vivienda Córdoba, reforma baño cocina Córdoba">
+  <link rel="canonical" href="https://alvaroporcel.com/">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Álvaro Porcel · Reformas Integrales en Córdoba">
+  <meta property="og:description" content="Más de 20 años reformando viviendas y negocios en Córdoba. Precio cerrado, plazos reales.">
+  <meta property="og:image" content="https://img77.uenicdn.com/image/upload/v1615569219/business/c78b7827-2d8e-49ff-ae54-ec12b99744d9.jpg">
+  <meta property="og:type" content="website">
+
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"LocalBusiness","name":"Álvaro Porcel Reformas Integrales","telephone":"+34658636457","email":"info@alvaroporcel.com","address":{"@type":"PostalAddress","streetAddress":"Calle Márquez de Guadalcázar, 4 local","addressLocality":"Córdoba","postalCode":"14006","addressCountry":"ES"},"openingHours":"Mo-Fr 08:00-19:00, Sa 09:00-14:00","priceRange":"€€","image":"https://img77.uenicdn.com/image/upload/v1615569219/business/c78b7827-2d8e-49ff-ae54-ec12b99744d9.jpg"}
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    /* ─── Variables ─────────────────────────────────── */
+    :root {
+      --bg:        #F2EDE3;
+      --bg-alt:    #FDFAF5;
+      --dark:      #1A1208;
+      --text:      #352B1F;
+      --muted:     #7C6B5A;
+      --primary:   #C4621E;
+      --primary-h: #A8531A;
+      --border:    #DDD5C8;
+      --white:     #FEFCF8;
+      --serif:     'DM Serif Display', Georgia, serif;
+      --sans:      'Inter', system-ui, sans-serif;
+      --ease:      cubic-bezier(.25,.46,.45,.94);
+    }
+
+    /* ─── Reset ─────────────────────────────────────── */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; font-size: 16px; }
+    body { font-family: var(--sans); color: var(--text); background: var(--bg-alt); -webkit-font-smoothing: antialiased; }
+    img { display: block; max-width: 100%; }
+    a { color: inherit; text-decoration: none; }
+    ul { list-style: none; }
+    button { font: inherit; cursor: pointer; border: none; background: none; }
+
+    /* ─── Tipografía ────────────────────────────────── */
+    .display { font-family: var(--serif); line-height: 1.08; letter-spacing: -.02em; }
+    .label {
+      font-size: .72rem; font-weight: 700; letter-spacing: .14em;
+      text-transform: uppercase; color: var(--primary);
+    }
+
+    /* ─── Utilidades ────────────────────────────────── */
+    .wrap { max-width: 1140px; margin: 0 auto; padding: 0 28px; }
+    .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0,0,0,0); }
+
+    /* ─── Botones ───────────────────────────────────── */
+    .btn {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 13px 26px; border-radius: 6px;
+      font-family: var(--sans); font-size: .9rem; font-weight: 600;
+      transition: background .2s var(--ease), transform .15s, box-shadow .2s;
+      white-space: nowrap;
+    }
+    .btn:active { transform: scale(.97); }
+    .btn-fill {
+      background: var(--primary); color: var(--white);
+      box-shadow: 0 2px 12px rgba(196,98,30,.28);
+    }
+    .btn-fill:hover { background: var(--primary-h); box-shadow: 0 4px 20px rgba(196,98,30,.38); transform: translateY(-1px); }
+    .btn-ghost {
+      background: transparent; color: var(--text);
+      border: 1.5px solid var(--border);
+    }
+    .btn-ghost:hover { border-color: var(--text); }
+    .btn-wa {
+      background: #22C55E; color: #fff;
+      box-shadow: 0 2px 12px rgba(34,197,94,.3);
+    }
+    .btn-wa:hover { background: #16a34a; transform: translateY(-1px); }
+    .btn-dark { background: var(--dark); color: var(--white); }
+    .btn-dark:hover { background: #2c2010; transform: translateY(-1px); }
+
+    /* ─── Header ─────────────────────────────────────── */
+    #header {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+      padding: 0 28px; height: 64px;
+      display: flex; align-items: center; justify-content: space-between;
+      background: rgba(253,250,245,.92);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid transparent;
+      transition: border-color .3s, box-shadow .3s;
+    }
+    #header.solid {
+      border-color: var(--border);
+      box-shadow: 0 1px 16px rgba(26,18,8,.06);
+    }
+    .header-logo {
+      display: flex; align-items: center; gap: 10px;
+    }
+    .header-logo img {
+      height: 38px; width: 38px; object-fit: cover; border-radius: 5px;
+    }
+    .logo-name { font-family: var(--serif); font-size: 1.1rem; color: var(--dark); line-height: 1.1; }
+    .logo-sub  { font-size: .68rem; color: var(--muted); font-weight: 500; letter-spacing: .04em; }
+    .header-nav { display: flex; align-items: center; gap: 28px; }
+    .header-nav a {
+      font-size: .86rem; font-weight: 500; color: var(--muted);
+      transition: color .2s;
+    }
+    .header-nav a:hover { color: var(--dark); }
+    .header-right { display: flex; align-items: center; gap: 12px; }
+    .header-phone {
+      display: flex; align-items: center; gap: 6px;
+      font-size: .88rem; font-weight: 700; color: var(--dark);
+      transition: color .2s;
+    }
+    .header-phone:hover { color: var(--primary); }
+    .header-phone svg { color: var(--primary); flex-shrink: 0; }
+    .nav-toggle {
+      display: none; flex-direction: column; gap: 5px;
+      padding: 6px; width: 36px; height: 36px; justify-content: center;
+    }
+    .nav-toggle span {
+      display: block; height: 2px; background: var(--dark); border-radius: 2px;
+      transition: transform .25s var(--ease), opacity .25s;
+    }
+    .nav-toggle.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+    .nav-toggle.open span:nth-child(2) { opacity: 0; }
+    .nav-toggle.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+    /* Mobile drawer */
+    #mobile-menu {
+      display: none; position: fixed; inset: 64px 0 0 0; z-index: 99;
+      background: var(--bg-alt); padding: 32px 28px;
+      flex-direction: column; gap: 6px;
+      border-top: 1px solid var(--border);
+      transform: translateX(100%);
+      transition: transform .3s var(--ease);
+    }
+    #mobile-menu.open { transform: none; }
+    #mobile-menu a {
+      font-size: 1.05rem; font-weight: 500; color: var(--text);
+      padding: 12px 0; border-bottom: 1px solid var(--border);
+      display: block;
+    }
+    .mobile-ctas { display: flex; flex-direction: column; gap: 10px; margin-top: 20px; }
+    .mobile-ctas .btn { justify-content: center; }
+
+    /* ─── Hero (split layout) ──────────────────────── */
+    #hero {
+      min-height: 100vh; min-height: 100svh;
+      display: grid; grid-template-columns: 55% 45%;
+      padding-top: 64px;
+    }
+    .hero-left {
+      background: var(--bg); padding: 72px 56px 72px 28px;
+      display: flex; flex-direction: column; justify-content: center;
+      position: relative; z-index: 1;
+    }
+    .hero-left .wrap-inner { max-width: 580px; margin-left: auto; }
+    .hero-eyebrow {
+      display: flex; align-items: center; gap: 10px; margin-bottom: 28px;
+    }
+    .hero-dot {
+      width: 8px; height: 8px; border-radius: 50%; background: var(--primary);
+    }
+    .hero-eyebrow span {
+      font-size: .78rem; font-weight: 600; color: var(--muted); letter-spacing: .06em;
+    }
+    .hero-h1 {
+      font-family: var(--serif);
+      font-size: clamp(2.4rem, 4.5vw, 3.8rem);
+      line-height: 1.08; letter-spacing: -.025em;
+      color: var(--dark); margin-bottom: 22px;
+    }
+    .hero-h1 em { font-style: italic; color: var(--primary); }
+    .hero-p {
+      font-size: 1.05rem; line-height: 1.75; color: var(--muted);
+      max-width: 460px; margin-bottom: 36px;
+    }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 52px; }
+    .hero-proof {
+      display: flex; gap: 32px; padding-top: 32px;
+      border-top: 1px solid var(--border);
+    }
+    .hero-proof-item {}
+    .hero-proof-num {
+      font-family: var(--serif); font-size: 1.9rem; color: var(--dark); line-height: 1;
+    }
+    .hero-proof-num b { color: var(--primary); font-style: italic; }
+    .hero-proof-label { font-size: .78rem; color: var(--muted); margin-top: 3px; font-weight: 500; }
+
+    .hero-right {
+      position: relative; overflow: hidden;
+    }
+    .hero-right img {
+      width: 100%; height: 100%;
+      object-fit: cover; object-position: center;
+    }
+    .hero-right::after {
+      content: ''; position: absolute; inset: 0;
+      background: linear-gradient(to right, var(--bg) 0%, transparent 8%);
+    }
+
+    /* ─── Diferenciadores ────────────────────────── */
+    #pitch { background: var(--white); padding: 96px 0; }
+    .pitch-intro {
+      text-align: center; max-width: 680px; margin: 0 auto 72px;
+    }
+    .pitch-intro h2 {
+      font-family: var(--serif);
+      font-size: clamp(1.8rem, 3vw, 2.6rem);
+      color: var(--dark); margin: 12px 0 16px;
+    }
+    .pitch-intro p { font-size: 1rem; color: var(--muted); line-height: 1.75; }
+    .pitch-grid {
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 2px;
+      border: 1px solid var(--border); border-radius: 10px; overflow: hidden;
+    }
+    .pitch-item {
+      padding: 40px 36px; background: var(--bg-alt);
+      border-right: 1px solid var(--border);
+      transition: background .2s;
+    }
+    .pitch-item:last-child { border-right: none; }
+    .pitch-item:hover { background: var(--bg); }
+    .pitch-num {
+      font-family: var(--serif); font-size: 3.5rem;
+      color: var(--border); line-height: 1; margin-bottom: 20px;
+      transition: color .2s;
+    }
+    .pitch-item:hover .pitch-num { color: var(--primary); }
+    .pitch-item h3 {
+      font-size: 1.05rem; font-weight: 700; color: var(--dark);
+      margin-bottom: 10px;
+    }
+    .pitch-item p { font-size: .9rem; color: var(--muted); line-height: 1.7; }
+
+    /* ─── Servicios (lista editorial) ──────────────── */
+    #servicios { background: var(--bg); padding: 96px 0; }
+    .servicios-grid {
+      display: grid; grid-template-columns: 1fr 1fr;
+      gap: 72px; align-items: start;
+    }
+    .servicios-left { position: sticky; top: 100px; }
+    .servicios-left h2 {
+      font-family: var(--serif);
+      font-size: clamp(1.9rem, 3vw, 2.8rem);
+      color: var(--dark); margin: 12px 0 18px;
+    }
+    .servicios-left p { font-size: .97rem; color: var(--muted); line-height: 1.75; margin-bottom: 28px; }
+    .servicios-list { list-style: none; }
+    .s-item {
+      border-top: 1px solid var(--border);
+      padding: 28px 0; cursor: default;
+      transition: background .15s;
+    }
+    .s-item:last-child { border-bottom: 1px solid var(--border); }
+    .s-header {
+      display: flex; justify-content: space-between;
+      align-items: baseline; gap: 16px;
+    }
+    .s-num { font-size: .72rem; font-weight: 700; color: var(--primary); letter-spacing: .1em; }
+    .s-name {
+      font-size: 1.08rem; font-weight: 600; color: var(--dark);
+      flex: 1; transition: color .2s;
+    }
+    .s-item:hover .s-name { color: var(--primary); }
+    .s-arrow {
+      color: var(--border); font-size: 1.2rem; line-height: 1;
+      transition: transform .2s var(--ease), color .2s;
+    }
+    .s-item:hover .s-arrow { transform: translateX(4px); color: var(--primary); }
+    .s-desc {
+      font-size: .88rem; color: var(--muted); line-height: 1.7;
+      margin-top: 10px; max-width: 440px;
+    }
+
+    /* ─── Proceso ────────────────────────────────── */
+    #proceso { background: var(--white); padding: 96px 0; }
+    .proceso-head { text-align: center; margin-bottom: 64px; }
+    .proceso-head h2 {
+      font-family: var(--serif);
+      font-size: clamp(1.8rem, 2.8vw, 2.5rem);
+      color: var(--dark); margin: 12px 0 14px;
+    }
+    .proceso-head p { font-size: .97rem; color: var(--muted); }
+    .proceso-steps {
+      display: grid; grid-template-columns: repeat(4, 1fr); position: relative;
+    }
+    .proceso-steps::before {
+      content: ''; position: absolute;
+      top: 22px; left: 12.5%; right: 12.5%; height: 1px;
+      background: var(--border);
+    }
+    .p-step { display: flex; flex-direction: column; align-items: center; text-align: center; padding: 0 20px; }
+    .p-step-num {
+      width: 44px; height: 44px; border-radius: 50%;
+      background: var(--bg); border: 1.5px solid var(--border);
+      display: flex; align-items: center; justify-content: center;
+      font-family: var(--serif); font-size: 1.1rem; color: var(--primary);
+      margin-bottom: 24px; position: relative; z-index: 1;
+      transition: background .2s, border-color .2s;
+    }
+    .p-step:hover .p-step-num { background: var(--primary); border-color: var(--primary); color: var(--white); }
+    .p-step h3 { font-size: .95rem; font-weight: 700; color: var(--dark); margin-bottom: 8px; }
+    .p-step p { font-size: .83rem; color: var(--muted); line-height: 1.65; }
+
+    /* ─── Testimonios ────────────────────────────── */
+    #opiniones { background: var(--dark); padding: 96px 0; }
+    .opiniones-head { margin-bottom: 56px; }
+    .opiniones-head .label { color: rgba(253,250,245,.4); letter-spacing: .14em; }
+    .opiniones-head h2 {
+      font-family: var(--serif);
+      font-size: clamp(1.8rem, 2.8vw, 2.5rem);
+      color: var(--white); margin-top: 10px;
+    }
+    .testi-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+    .testi-card {
+      background: rgba(253,250,245,.05);
+      border: 1px solid rgba(253,250,245,.09);
+      border-radius: 10px; padding: 40px;
+      transition: background .2s;
+    }
+    .testi-card:hover { background: rgba(253,250,245,.08); }
+    .testi-quote {
+      font-family: var(--serif); font-size: 3rem;
+      color: var(--primary); line-height: .8; margin-bottom: 16px;
+      display: block;
+    }
+    .testi-text {
+      font-size: 1.02rem; color: rgba(253,250,245,.78);
+      line-height: 1.75; margin-bottom: 28px;
+    }
+    .testi-author { display: flex; align-items: center; gap: 14px; }
+    .testi-avatar {
+      width: 42px; height: 42px; border-radius: 50%;
+      background: rgba(196,98,30,.25); border: 1px solid rgba(196,98,30,.3);
+      display: flex; align-items: center; justify-content: center;
+      font-family: var(--serif); color: var(--primary); font-size: .95rem;
+    }
+    .testi-name { font-size: .92rem; font-weight: 700; color: var(--white); }
+    .testi-detail { font-size: .78rem; color: rgba(253,250,245,.45); margin-top: 2px; }
+    .testi-stars { display: flex; gap: 3px; margin-top: 6px; }
+    .testi-stars svg { color: #FBBF24; }
+
+    /* ─── CTA Strip ──────────────────────────────── */
+    #cta {
+      background: var(--primary); padding: 72px 0;
+    }
+    .cta-inner {
+      display: flex; justify-content: space-between; align-items: center;
+      gap: 32px; flex-wrap: wrap;
+    }
+    .cta-copy h2 {
+      font-family: var(--serif);
+      font-size: clamp(1.6rem, 2.8vw, 2.2rem);
+      color: var(--white); margin-bottom: 8px;
+    }
+    .cta-copy p { font-size: .97rem; color: rgba(253,250,245,.72); max-width: 480px; line-height: 1.7; }
+    .cta-btns { display: flex; gap: 12px; flex-wrap: wrap; flex-shrink: 0; }
+    .btn-white { background: var(--white); color: var(--primary); font-weight: 700; }
+    .btn-white:hover { background: #f0ece4; transform: translateY(-1px); }
+    .btn-outline-white {
+      background: transparent; color: var(--white);
+      border: 1.5px solid rgba(253,250,245,.4);
+    }
+    .btn-outline-white:hover { border-color: var(--white); background: rgba(253,250,245,.08); }
+
+    /* ─── Contacto ───────────────────────────────── */
+    #contacto { background: var(--bg); padding: 96px 0; }
+    .contacto-grid {
+      display: grid; grid-template-columns: 1fr 1.1fr; gap: 72px; align-items: start;
+    }
+    .contacto-info h2 {
+      font-family: var(--serif);
+      font-size: clamp(1.8rem, 2.8vw, 2.5rem);
+      color: var(--dark); margin: 10px 0 16px;
+    }
+    .contacto-info > p { font-size: .97rem; color: var(--muted); line-height: 1.75; margin-bottom: 36px; }
+    .ci-items { display: flex; flex-direction: column; gap: 18px; }
+    .ci-item { display: flex; align-items: flex-start; gap: 14px; }
+    .ci-icon {
+      width: 40px; height: 40px; min-width: 40px; border-radius: 8px;
+      background: var(--white); border: 1px solid var(--border);
+      display: flex; align-items: center; justify-content: center;
+    }
+    .ci-icon svg { color: var(--primary); }
+    .ci-label { font-size: .72rem; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: .08em; margin-bottom: 2px; }
+    .ci-value { font-size: .95rem; font-weight: 600; color: var(--dark); line-height: 1.5; }
+    .ci-value a { color: var(--primary); transition: color .2s; }
+    .ci-value a:hover { color: var(--primary-h); }
+
+    /* Formulario */
+    .form-card {
+      background: var(--white); border: 1px solid var(--border);
+      border-radius: 12px; padding: 44px 40px;
+      box-shadow: 0 4px 24px rgba(26,18,8,.06);
+    }
+    .form-card h3 {
+      font-family: var(--serif); font-size: 1.5rem; color: var(--dark); margin-bottom: 6px;
+    }
+    .form-card-sub { font-size: .88rem; color: var(--muted); margin-bottom: 28px; }
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+    .fg { display: flex; flex-direction: column; gap: 5px; margin-bottom: 14px; }
+    .fg label { font-size: .82rem; font-weight: 600; color: var(--text); }
+    .fg input, .fg textarea, .fg select {
+      padding: 11px 14px; font-family: var(--sans); font-size: .92rem;
+      color: var(--text); background: var(--bg);
+      border: 1.5px solid var(--border); border-radius: 7px;
+      outline: none; width: 100%;
+      transition: border-color .2s, box-shadow .2s;
+    }
+    .fg input:focus, .fg textarea:focus, .fg select:focus {
+      border-color: var(--primary);
+      box-shadow: 0 0 0 3px rgba(196,98,30,.1);
+    }
+    .fg textarea { min-height: 100px; resize: vertical; }
+    .form-submit { width: 100%; justify-content: center; padding: 14px; font-size: .95rem; margin-top: 4px; }
+    #form-status { text-align: center; font-size: .82rem; min-height: 20px; margin-top: 10px; }
+
+    /* ─── Footer ─────────────────────────────────── */
+    #footer { background: var(--dark); padding: 64px 0 0; }
+    .footer-grid {
+      display: grid; grid-template-columns: 1.8fr 1fr 1fr 1fr;
+      gap: 48px; padding-bottom: 48px;
+      border-bottom: 1px solid rgba(253,250,245,.08);
+    }
+    .footer-brand p {
+      font-size: .88rem; color: rgba(253,250,245,.45);
+      line-height: 1.75; margin: 14px 0 22px;
+    }
+    .footer-brand-name { font-family: var(--serif); font-size: 1.1rem; color: var(--white); }
+    .footer-brand-sub { font-size: .7rem; color: var(--primary); letter-spacing: .06em; font-weight: 500; }
+    .footer-social { display: flex; gap: 8px; }
+    .footer-social a {
+      width: 36px; height: 36px; border-radius: 7px;
+      background: rgba(253,250,245,.07);
+      display: flex; align-items: center; justify-content: center;
+      transition: background .2s;
+    }
+    .footer-social a:hover { background: var(--primary); }
+    .footer-col h4 {
+      font-size: .72rem; font-weight: 700; text-transform: uppercase;
+      letter-spacing: .1em; color: rgba(253,250,245,.35);
+      margin-bottom: 18px;
+    }
+    .footer-col ul { display: flex; flex-direction: column; gap: 9px; }
+    .footer-col ul li a {
+      font-size: .88rem; color: rgba(253,250,245,.5);
+      transition: color .2s;
+    }
+    .footer-col ul li a:hover { color: rgba(253,250,245,.9); }
+    .footer-ci { display: flex; flex-direction: column; gap: 10px; }
+    .fci { display: flex; gap: 10px; align-items: flex-start; }
+    .fci svg { color: var(--primary); flex-shrink: 0; margin-top: 2px; }
+    .fci span { font-size: .85rem; color: rgba(253,250,245,.48); line-height: 1.5; }
+    .fci a { color: rgba(253,250,245,.48); transition: color .2s; }
+    .fci a:hover { color: var(--primary); }
+    .footer-bottom {
+      padding: 20px 0;
+      display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px;
+    }
+    .footer-bottom p { font-size: .78rem; color: rgba(253,250,245,.25); }
+
+    /* ─── Mobile sticky bar ──────────────────────── */
+    #sticky-bar {
+      display: none;
+      position: fixed; bottom: 0; left: 0; right: 0; z-index: 200;
+      padding: 10px 16px 14px;
+      background: var(--white);
+      border-top: 1px solid var(--border);
+      box-shadow: 0 -4px 20px rgba(26,18,8,.1);
+      gap: 10px;
+    }
+    #sticky-bar .btn { flex: 1; justify-content: center; font-size: .88rem; padding: 12px; }
+
+    /* ─── Animaciones ────────────────────────────── */
+    .anim {
+      opacity: 0; transform: translateY(24px);
+      transition: opacity .6s var(--ease), transform .6s var(--ease);
+    }
+    .anim.in { opacity: 1; transform: none; }
+    .anim-d1 { transition-delay: .08s; }
+    .anim-d2 { transition-delay: .16s; }
+    .anim-d3 { transition-delay: .24s; }
+    .anim-d4 { transition-delay: .32s; }
+
+    /* ─── Responsive ─────────────────────────────── */
+    @media (max-width: 1024px) {
+      .footer-grid { grid-template-columns: 1fr 1fr; }
+    }
+
+    @media (max-width: 900px) {
+      #hero { grid-template-columns: 1fr; }
+      .hero-left { padding: 56px 28px 48px; order: 2; }
+      .hero-left .wrap-inner { max-width: 100%; margin: 0; }
+      .hero-right { order: 1; height: 55vw; min-height: 280px; max-height: 400px; }
+      .hero-right::after { background: linear-gradient(to bottom, transparent 70%, var(--bg) 100%); }
+      .servicios-grid { grid-template-columns: 1fr; gap: 40px; }
+      .servicios-left { position: static; }
+      .contacto-grid { grid-template-columns: 1fr; gap: 40px; }
+      .testi-grid { grid-template-columns: 1fr; }
+      .pitch-grid { grid-template-columns: 1fr; }
+      .pitch-item { border-right: none; border-bottom: 1px solid var(--border); }
+      .pitch-item:last-child { border-bottom: none; }
+    }
+
+    @media (max-width: 768px) {
+      .header-nav { display: none; }
+      .header-phone { display: none; }
+      .header-right .btn { display: none; }
+      .nav-toggle { display: flex; }
+      #mobile-menu { display: flex; }
+      #sticky-bar { display: flex; }
+      body { padding-bottom: 74px; }
+      .proceso-steps { grid-template-columns: 1fr 1fr; gap: 40px; }
+      .proceso-steps::before { display: none; }
+      .cta-inner { flex-direction: column; text-align: center; }
+      .cta-btns { justify-content: center; }
+      .footer-grid { grid-template-columns: 1fr; gap: 28px; }
+      .form-row { grid-template-columns: 1fr; }
+      .form-card { padding: 28px 20px; }
+      .hero-proof { gap: 20px; }
+    }
+
+    @media (max-width: 480px) {
+      .hero-actions { flex-direction: column; }
+      .hero-actions .btn { width: 100%; justify-content: center; }
+      .proceso-steps { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- ═══════════════ HEADER ═══════════════ -->
+<header id="header">
+  <a href="#inicio" class="header-logo" aria-label="Álvaro Porcel Reformas — Inicio">
+    <img
+      src="https://img77.uenicdn.com/image/upload/v1615569955/business/5316a9742d8a4dda8a8b0f1298b96728.jpg"
+      alt="Logo Álvaro Porcel Reformas"
+      onerror="this.style.display='none'"
+    >
+    <div>
+      <div class="logo-name">Álvaro Porcel</div>
+      <div class="logo-sub">Reformas · Córdoba</div>
+    </div>
+  </a>
+
+  <nav class="header-nav" aria-label="Navegación principal">
+    <a href="#servicios">Servicios</a>
+    <a href="#proceso">Cómo trabajamos</a>
+    <a href="#opiniones">Opiniones</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+
+  <div class="header-right">
+    <a href="tel:+34658636457" class="header-phone" aria-label="Llamar al 658 636 457">
+      <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 014.69 12 19.79 19.79 0 011.65 3.38 2 2 0 013.62 1h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L7.91 8.54a16 16 0 006 6l.91-.91a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+      658 636 457
+    </a>
+    <a href="#contacto" class="btn btn-fill" style="padding:10px 20px;font-size:.84rem;">Presupuesto gratis</a>
+    <button class="nav-toggle" id="nav-toggle" aria-label="Abrir menú" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- Mobile menu -->
+<nav id="mobile-menu" aria-label="Menú móvil">
+  <a href="#servicios">Servicios</a>
+  <a href="#proceso">Cómo trabajamos</a>
+  <a href="#opiniones">Opiniones</a>
+  <a href="#contacto">Contacto</a>
+  <div class="mobile-ctas">
+    <a href="tel:+34658636457" class="btn btn-dark">
+      <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 014.69 12 19.79 19.79 0 011.65 3.38 2 2 0 013.62 1h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L7.91 8.54a16 16 0 006 6l.91-.91a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+      Llamar: 658 636 457
+    </a>
+    <a href="https://wa.me/34658636457?text=Hola%2C%20me%20gustar%C3%ADa%20pedir%20presupuesto" class="btn btn-wa" target="_blank" rel="noopener">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+      WhatsApp
+    </a>
+  </div>
+</nav>
+
+
+<!-- ═══════════════ HERO ═══════════════ -->
+<section id="inicio" aria-label="Portada">
+  <div id="hero">
+
+    <div class="hero-left">
+      <div class="wrap-inner">
+        <div class="hero-eyebrow">
+          <span class="hero-dot" aria-hidden="true"></span>
+          <span>Córdoba · Más de 20 años en el sector</span>
+        </div>
+
+        <h1 class="hero-h1 display">
+          Tu reforma en Córdoba<br>
+          sin el drama <em>habitual</em>
+        </h1>
+
+        <p class="hero-p">
+          Llevamos más de dos décadas haciendo reformas en Córdoba. Hemos visto lo que pasa cuando no se hace bien. Por eso empezamos cada proyecto con precio cerrado, plazos escritos y alguien que te coge el teléfono.
+        </p>
+
+        <div class="hero-actions">
+          <a href="tel:+34658636457" class="btn btn-fill">
+            <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 014.69 12 19.79 19.79 0 011.65 3.38 2 2 0 013.62 1h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L7.91 8.54a16 16 0 006 6l.91-.91a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+            Llamar ahora
+          </a>
+          <a href="#contacto" class="btn btn-ghost">Pedir presupuesto</a>
+        </div>
+
+        <div class="hero-proof" role="list">
+          <div class="hero-proof-item" role="listitem">
+            <div class="hero-proof-num display">20<b>+</b></div>
+            <div class="hero-proof-label">Años en Córdoba</div>
+          </div>
+          <div class="hero-proof-item" role="listitem">
+            <div class="hero-proof-num display">500<b>+</b></div>
+            <div class="hero-proof-label">Obras realizadas</div>
+          </div>
+          <div class="hero-proof-item" role="listitem">
+            <div class="hero-proof-num display" style="font-size:1.5rem; padding-top:.3rem;">Precio<b> cerrado</b></div>
+            <div class="hero-proof-label">Sin sorpresas en la factura</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-right" role="img" aria-label="Reforma de vivienda realizada en Córdoba">
+      <img
+        src="https://img77.uenicdn.com/image/upload/v1615569219/business/c78b7827-2d8e-49ff-ae54-ec12b99744d9.jpg"
+        alt="Reforma integral de vivienda en Córdoba por Álvaro Porcel"
+        loading="eager"
+        fetchpriority="high"
+      >
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ═══════════════ DIFERENCIADORES ═══════════════ -->
+<section id="pitch" aria-labelledby="pitch-title">
+  <div class="wrap">
+    <div class="pitch-intro">
+      <span class="label">Por qué importa elegir bien</span>
+      <h2 class="display" id="pitch-title">Una reforma mal gestionada cuesta el doble</h2>
+      <p>No en materiales, sino en tiempo, nervios y retrabajos. Nosotros lo hacemos diferente, y hay tres razones concretas por las que no somos una empresa más.</p>
+    </div>
+
+    <div class="pitch-grid">
+      <div class="pitch-item anim">
+        <div class="pitch-num display" aria-hidden="true">01</div>
+        <h3>Precio cerrado desde el primer día</h3>
+        <p>Antes de empezar la obra ya tienes el precio total en papel. No hay sorpresas a mitad, no hay costes extra "imprevistos". Si lo firmamos, eso es lo que se cobra.</p>
+      </div>
+      <div class="pitch-item anim anim-d1">
+        <div class="pitch-num display" aria-hidden="true">02</div>
+        <h3>Un interlocutor, no diez</h3>
+        <p>No tienes que coordinarte con el pintor, el fontanero y el electricista por tu cuenta. Nosotros gestionamos el equipo completo. Tú solo hablas con una persona.</p>
+      </div>
+      <div class="pitch-item anim anim-d2">
+        <div class="pitch-num display" aria-hidden="true">03</div>
+        <h3>Plazos reales, no de venta</h3>
+        <p>Te decimos cuánto va a tardar de verdad, aunque no sea lo que quieres escuchar. Preferimos ser honestos al inicio que tener que dar explicaciones a mitad de obra.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════ SERVICIOS ═══════════════ -->
+<section id="servicios" aria-labelledby="servicios-title">
+  <div class="wrap">
+    <div class="servicios-grid">
+
+      <div class="servicios-left">
+        <span class="label">Lo que hacemos</span>
+        <h2 class="display" id="servicios-title">Reformas completas o lo que necesites</h2>
+        <p>No cogemos cualquier trabajo y lo hacemos regular. Nos especializamos en lo que realmente sabemos hacer bien, y si algo se escapa de nuestro foco, te lo decimos directamente.</p>
+        <a href="#contacto" class="btn btn-fill" style="margin-top:8px;">
+          Hablar del proyecto
+          <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </a>
+      </div>
+
+      <ul class="servicios-list" aria-label="Servicios de Álvaro Porcel Reformas">
+
+        <li class="s-item anim">
+          <div class="s-header">
+            <span class="s-num">01</span>
+            <h3 class="s-name">Reformas integrales de vivienda</h3>
+            <span class="s-arrow" aria-hidden="true">→</span>
+          </div>
+          <p class="s-desc">Cambiamos todo lo que hay que cambiar: distribución, suelos, paredes, fontanería, electricidad y acabados. Coordinamos cada gremio para que no tengas que hacerlo tú.</p>
+        </li>
+
+        <li class="s-item anim anim-d1">
+          <div class="s-header">
+            <span class="s-num">02</span>
+            <h3 class="s-name">Baños y cocinas</h3>
+            <span class="s-arrow" aria-hidden="true">→</span>
+          </div>
+          <p class="s-desc">Alicatado, fontanería, carpintería y electricidad incluidos. Renovamos los dos espacios que más se usan y que más se notan cuando están bien hechos.</p>
+        </li>
+
+        <li class="s-item anim anim-d2">
+          <div class="s-header">
+            <span class="s-num">03</span>
+            <h3 class="s-name">Locales comerciales</h3>
+            <span class="s-arrow" aria-hidden="true">→</span>
+          </div>
+          <p class="s-desc">Sabemos que cada día cerrado es dinero perdido. Planificamos la obra para minimizar el tiempo de cierre y cumplir la fecha de apertura que necesitas.</p>
+        </li>
+
+        <li class="s-item anim anim-d1">
+          <div class="s-header">
+            <span class="s-num">04</span>
+            <h3 class="s-name">Comunidades de propietarios</h3>
+            <span class="s-arrow" aria-hidden="true">→</span>
+          </div>
+          <p class="s-desc">Presupuestos claros para comunidades: escaleras, fachadas, patios y zonas comunes. Trabajamos directamente con el administrador de fincas para agilizar la aprobación.</p>
+        </li>
+
+        <li class="s-item anim anim-d2">
+          <div class="s-header">
+            <span class="s-num">05</span>
+            <h3 class="s-name">Pintura, revestimientos y acabados</h3>
+            <span class="s-arrow" aria-hidden="true">→</span>
+          </div>
+          <p class="s-desc">Pintura interior y exterior, microcemento, escayola y alicatado. Los acabados son lo último que se ve y lo primero que se juzga. Los cuidamos.</p>
+        </li>
+
+        <li class="s-item anim anim-d1">
+          <div class="s-header">
+            <span class="s-num">06</span>
+            <h3 class="s-name">Reparaciones y obras puntuales</h3>
+            <span class="s-arrow" aria-hidden="true">→</span>
+          </div>
+          <p class="s-desc">Si no necesitas una reforma entera, también atendemos trabajos concretos: una humedad, un suelo roto, una instalación que falla. Sin mínimos artificiales.</p>
+        </li>
+
+      </ul>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════ PROCESO ═══════════════ -->
+<section id="proceso" aria-labelledby="proceso-title">
+  <div class="wrap">
+    <div class="proceso-head">
+      <span class="label">Cómo funciona</span>
+      <h2 class="display" id="proceso-title">Sin vueltas ni pasos innecesarios</h2>
+      <p style="color:var(--muted);max-width:500px;margin:0 auto;font-size:.97rem;">Desde que nos contactas hasta que te entregamos la obra terminada, el proceso es simple. Y te lo contamos antes de empezar.</p>
+    </div>
+
+    <div class="proceso-steps">
+      <div class="p-step anim">
+        <div class="p-step-num display" aria-label="Paso 1">1</div>
+        <h3>Nos contactas</h3>
+        <p>Por teléfono, WhatsApp o el formulario. Te respondemos el mismo día, siempre.</p>
+      </div>
+      <div class="p-step anim anim-d1">
+        <div class="p-step-num display" aria-label="Paso 2">2</div>
+        <h3>Visita y precio cerrado</h3>
+        <p>Quedamos en el espacio, vemos lo que hay que hacer y te entregamos presupuesto detallado sin coste.</p>
+      </div>
+      <div class="p-step anim anim-d2">
+        <div class="p-step-num display" aria-label="Paso 3">3</div>
+        <h3>Empezamos la obra</h3>
+        <p>En la fecha acordada, con el equipo completo. Te mantenemos informado sin que tengas que preguntar.</p>
+      </div>
+      <div class="p-step anim anim-d3">
+        <div class="p-step-num display" aria-label="Paso 4">4</div>
+        <h3>Entrega con garantía</h3>
+        <p>Revisamos juntos el resultado. Todo lo que hacemos tiene garantía por escrito. No desaparecemos.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════ TESTIMONIOS ═══════════════ -->
+<section id="opiniones" aria-labelledby="opiniones-title">
+  <div class="wrap">
+    <div class="opiniones-head">
+      <span class="label">Lo que dicen los clientes</span>
+      <h2 class="display" id="opiniones-title">Sin adornar</h2>
+    </div>
+
+    <div class="testi-grid">
+
+      <article class="testi-card anim">
+        <span class="testi-quote display" aria-hidden="true">"</span>
+        <p class="testi-text">Excelente. Son eficientes y trabajan a un buen precio. Reformé el baño principal y quedé muy contento con el resultado. Limpiaron al terminar y cumplieron exactamente el plazo que me dijeron.</p>
+        <div class="testi-author">
+          <div class="testi-avatar display" aria-hidden="true">ER</div>
+          <div>
+            <div class="testi-name">Eduardo Romero</div>
+            <div class="testi-detail">Córdoba · Reforma de baño</div>
+            <div class="testi-stars" aria-label="5 estrellas">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="testi-card anim anim-d1">
+        <span class="testi-quote display" aria-hidden="true">"</span>
+        <p class="testi-text">Necesitaba reformar una habitación y ellos lo hicieron de manera profesional. Los recomiendo sin dudarlo. El trato fue cercano, el precio fue lo que dijeron y el trabajo quedó bien hecho.</p>
+        <div class="testi-author">
+          <div class="testi-avatar display" aria-hidden="true">AT</div>
+          <div>
+            <div class="testi-name">Andrea Toledo</div>
+            <div class="testi-detail">Córdoba · Reforma de habitación</div>
+            <div class="testi-stars" aria-label="5 estrellas">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            </div>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════ CTA ═══════════════ -->
+<section id="cta" aria-label="Solicitar presupuesto">
+  <div class="wrap">
+    <div class="cta-inner">
+      <div class="cta-copy">
+        <h2 class="display">¿Ya tienes claro lo que necesitas?</h2>
+        <p>Cuéntanoslo. Venimos a ver el espacio, tomamos medidas y te damos un precio cerrado sin vueltas. Sin coste y sin compromiso.</p>
+      </div>
+      <div class="cta-btns">
+        <a href="tel:+34658636457" class="btn btn-white">
+          <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 014.69 12 19.79 19.79 0 011.65 3.38 2 2 0 013.62 1h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L7.91 8.54a16 16 0 006 6l.91-.91a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+          658 636 457
+        </a>
+        <a href="https://wa.me/34658636457?text=Hola%2C%20me%20gustar%C3%ADa%20pedir%20presupuesto%20para%20una%20reforma" class="btn btn-outline-white" target="_blank" rel="noopener">
+          WhatsApp
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════ CONTACTO ═══════════════ -->
+<section id="contacto" aria-labelledby="contacto-title">
+  <div class="wrap">
+    <div class="contacto-grid">
+
+      <div class="contacto-info">
+        <span class="label">Contáctanos</span>
+        <h2 class="display" id="contacto-title">Cuéntanos qué necesitas</h2>
+        <p>No hace falta que lo tengas todo pensado. Con saber qué espacio es y qué quieres cambiar es suficiente para empezar. El resto lo vemos juntos.</p>
+
+        <div class="ci-items">
+          <div class="ci-item">
+            <div class="ci-icon" aria-hidden="true">
+              <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 014.69 12 19.79 19.79 0 011.65 3.38 2 2 0 013.62 1h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L7.91 8.54a16 16 0 006 6l.91-.91a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+            </div>
+            <div>
+              <div class="ci-label">Teléfono</div>
+              <div class="ci-value"><a href="tel:+34658636457">658 636 457</a></div>
+            </div>
+          </div>
+          <div class="ci-item">
+            <div class="ci-icon" aria-hidden="true">
+              <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </div>
+            <div>
+              <div class="ci-label">Email</div>
+              <div class="ci-value"><a href="mailto:info@alvaroporcel.com">info@alvaroporcel.com</a></div>
+            </div>
+          </div>
+          <div class="ci-item">
+            <div class="ci-icon" aria-hidden="true">
+              <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <div>
+              <div class="ci-label">Oficina</div>
+              <div class="ci-value">C/ Márquez de Guadalcázar, 4 local<br>14006 Córdoba</div>
+            </div>
+          </div>
+          <div class="ci-item">
+            <div class="ci-icon" aria-hidden="true">
+              <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            </div>
+            <div>
+              <div class="ci-label">Horario</div>
+              <div class="ci-value">Lunes a viernes: 8:00 – 19:00<br>Sábados: 9:00 – 14:00</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="form-card anim">
+        <h3 class="display">Pide presupuesto</h3>
+        <p class="form-card-sub">Rellena esto y te llamamos nosotros. Sin compromiso.</p>
+
+        <form id="contact-form" novalidate>
+          <div class="form-row">
+            <div class="fg">
+              <label for="f-nombre">Nombre *</label>
+              <input type="text" id="f-nombre" name="nombre" placeholder="Tu nombre" required autocomplete="given-name">
+            </div>
+            <div class="fg">
+              <label for="f-telefono">Teléfono *</label>
+              <input type="tel" id="f-telefono" name="telefono" placeholder="6XX XXX XXX" required autocomplete="tel">
+            </div>
+          </div>
+
+          <div class="fg">
+            <label for="f-tipo">¿Qué necesitas reformar?</label>
+            <select id="f-tipo" name="tipo">
+              <option value="">Selecciona (opcional)</option>
+              <option>Vivienda completa</option>
+              <option>Baño o cocina</option>
+              <option>Local comercial</option>
+              <option>Comunidad de propietarios</option>
+              <option>Pintura o revestimiento</option>
+              <option>Reparación puntual</option>
+              <option>No sé todavía, quiero orientación</option>
+            </select>
+          </div>
+
+          <div class="fg">
+            <label for="f-msg">Cuéntanos algo más (opcional)</label>
+            <textarea id="f-msg" name="mensaje" placeholder="¿En qué zona de Córdoba es? ¿Tienes algún plazo en mente? Cualquier detalle ayuda."></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-fill form-submit">
+            <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+            Enviar solicitud
+          </button>
+          <p id="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════ FOOTER ═══════════════ -->
+<footer id="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+
+      <div class="footer-brand">
+        <div class="footer-brand-name">Álvaro Porcel</div>
+        <div class="footer-brand-sub">Reformas Integrales · Córdoba</div>
+        <p>Más de 20 años transformando viviendas, locales y comunidades en Córdoba. Precio cerrado, plazos reales, garantía en todo.</p>
+        <div class="footer-social">
+          <a href="https://www.facebook.com/%C3%81lvaro-Porcel-Reformas-con-estilo-156826491337944" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="rgba(253,250,245,.6)" aria-hidden="true"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+          </a>
+          <a href="https://wa.me/34658636457" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="rgba(253,250,245,.6)" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Servicios</h4>
+        <ul>
+          <li><a href="#servicios">Reformas integrales</a></li>
+          <li><a href="#servicios">Baños y cocinas</a></li>
+          <li><a href="#servicios">Locales comerciales</a></li>
+          <li><a href="#servicios">Comunidades</a></li>
+          <li><a href="#servicios">Pintura y acabados</a></li>
+          <li><a href="#servicios">Reparaciones</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Empresa</h4>
+        <ul>
+          <li><a href="#pitch">Por qué nosotros</a></li>
+          <li><a href="#proceso">Cómo trabajamos</a></li>
+          <li><a href="#opiniones">Opiniones</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Contacto</h4>
+        <div class="footer-ci">
+          <div class="fci">
+            <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 014.69 12 19.79 19.79 0 011.65 3.38 2 2 0 013.62 1h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L7.91 8.54a16 16 0 006 6l.91-.91a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+            <span><a href="tel:+34658636457">658 636 457</a></span>
+          </div>
+          <div class="fci">
+            <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            <span><a href="mailto:info@alvaroporcel.com">info@alvaroporcel.com</a></span>
+          </div>
+          <div class="fci">
+            <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            <span>C/ Márquez de Guadalcázar, 4<br>14006 Córdoba</span>
+          </div>
+          <div class="fci">
+            <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            <span>L–V 8:00–19:00 · Sáb 9:00–14:00</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2025 Álvaro Porcel Reformas Integrales · Córdoba</p>
+      <p>Todos los derechos reservados</p>
+    </div>
+  </div>
+</footer>
+
+
+<!-- ═══════════════ MOBILE STICKY BAR ═══════════════ -->
+<div id="sticky-bar" role="navigation" aria-label="Acciones rápidas">
+  <a href="tel:+34658636457" class="btn btn-dark">
+    <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 014.69 12 19.79 19.79 0 011.65 3.38 2 2 0 013.62 1h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L7.91 8.54a16 16 0 006 6l.91-.91a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+    Llamar
+  </a>
+  <a href="https://wa.me/34658636457?text=Hola%2C%20me%20gustar%C3%ADa%20pedir%20presupuesto%20para%20una%20reforma" class="btn btn-wa" target="_blank" rel="noopener">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    WhatsApp
+  </a>
+</div>
+
+
+<!-- ═══════════════ JAVASCRIPT ═══════════════ -->
+<script>
+(function () {
+  'use strict';
+
+  /* Header solidify on scroll */
+  var hdr = document.getElementById('header');
+  window.addEventListener('scroll', function () {
+    hdr.classList.toggle('solid', window.scrollY > 20);
+  }, { passive: true });
+
+  /* Mobile nav toggle */
+  var toggle   = document.getElementById('nav-toggle');
+  var mobileM  = document.getElementById('mobile-menu');
+  var isOpen   = false;
+
+  toggle.addEventListener('click', function () {
+    isOpen = !isOpen;
+    toggle.classList.toggle('open', isOpen);
+    mobileM.classList.toggle('open', isOpen);
+    toggle.setAttribute('aria-expanded', isOpen);
+    document.body.style.overflow = isOpen ? 'hidden' : '';
+  });
+
+  /* Close mobile menu on link click */
+  mobileM.querySelectorAll('a').forEach(function (a) {
+    a.addEventListener('click', function () {
+      isOpen = false;
+      toggle.classList.remove('open');
+      mobileM.classList.remove('open');
+      toggle.setAttribute('aria-expanded', 'false');
+      document.body.style.overflow = '';
+    });
+  });
+
+  /* Smooth scroll for anchor links */
+  document.querySelectorAll('a[href^="#"]').forEach(function (link) {
+    link.addEventListener('click', function (e) {
+      var target = document.querySelector(this.getAttribute('href'));
+      if (!target) return;
+      e.preventDefault();
+      var top = target.getBoundingClientRect().top + window.pageYOffset - 72;
+      window.scrollTo({ top: top, behavior: 'smooth' });
+    });
+  });
+
+  /* Scroll animations */
+  var animEls = document.querySelectorAll('.anim');
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('in');
+          io.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.1, rootMargin: '0px 0px -32px 0px' });
+    animEls.forEach(function (el) { io.observe(el); });
+  } else {
+    animEls.forEach(function (el) { el.classList.add('in'); });
+  }
+
+  /* Form handling */
+  var form   = document.getElementById('contact-form');
+  var status = document.getElementById('form-status');
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+
+    var nombre   = form.querySelector('#f-nombre').value.trim();
+    var telefono = form.querySelector('#f-telefono').value.trim();
+
+    if (!nombre || !telefono) {
+      status.style.color = '#EF4444';
+      status.textContent = 'Por favor, rellena tu nombre y teléfono.';
+      return;
+    }
+
+    var btn = form.querySelector('button[type="submit"]');
+    btn.disabled = true;
+    btn.textContent = 'Enviando…';
+    status.style.color = '';
+    status.textContent = '';
+
+    /* Aquí conectarías con tu backend / EmailJS / Formspree */
+    setTimeout(function () {
+      status.style.color = '#16a34a';
+      status.textContent = '✓ Solicitud recibida. Te llamamos en menos de 24 horas.';
+      form.reset();
+      btn.disabled = false;
+      btn.innerHTML = '<svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg> Enviar solicitud';
+    }, 1000);
+  });
+
+})();
+</script>
+
+</body>
+</html>
